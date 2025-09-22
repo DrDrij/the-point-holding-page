@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Point - Updating</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .logo {
+            font-size: 48px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 40px;
+            color: #000000;
+        }
+
+        .message {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            color: #333333;
+        }
+
+        .status {
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #666666;
+            margin-bottom: 20px;
+        }
+
+        .divider {
+            width: 60px;
+            height: 2px;
+            background-color: #000000;
+            margin: 30px auto;
+        }
+
+        .footer {
+            font-size: 12px;
+            color: #999999;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 36px;
+            }
+            
+            .message {
+                font-size: 16px;
+            }
+            
+            .container {
+                padding: 20px 15px;
+            }
+        }
+
+        /* Subtle animation */
+        .container {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="status">Site Update in Progress</div>
+        <h1 class="logo">THE POINT</h1>
+        <div class="divider"></div>
+        <p class="message">
+            We're currently updating our platform to deliver sharper analysis and deeper insights. 
+            Our commitment to critical journalism and progressive commentary remains unchanged.
+        </p>
+        <p class="message">
+            The Point will return shortly with enhanced features and the same uncompromising perspective you expect.
+        </p>
+        <div class="footer">
+            Thank you for your patience
+        </div>
+    </div>
+</body>
+</html>
